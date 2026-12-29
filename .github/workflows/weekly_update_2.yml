@@ -2,7 +2,7 @@ name: Weekly Efficiency Tracker Update
 
 on:
   schedule:
-    - cron: '37 11 * * 2'   # every Tuesday, 12:00 UTC -- same schedule as the main site
+    - cron: '37 17 * * 2'   # every Tuesday, 11:37 AM Central (17:37 UTC), 14 min after the value board
   workflow_dispatch: {}     # lets you trigger it manually from the Actions tab anytime
 
 permissions:
